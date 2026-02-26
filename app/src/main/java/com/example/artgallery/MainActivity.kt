@@ -14,8 +14,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
@@ -92,12 +90,11 @@ fun ArtGalleryScreen() {
                         }
                     }
             ) {
-                // 2. USAMOS IMAGE en lugar de Background
                 Image(
                     painter = painterResource(id = imageRes),
                     contentDescription = "Obra de arte",
                     modifier = Modifier.fillMaxSize(),
-                    contentScale = ContentScale.Crop // Esto hace que la foto llene el cuadro
+                    contentScale = ContentScale.Crop
                 )
             }
         }
